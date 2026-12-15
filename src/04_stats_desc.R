@@ -9,7 +9,6 @@ numeros <- loto |>
     derniere_sortie = max(date_de_tirage)
   )
 
-rm(list = ls())
 
 numeros |>
   arrange(derniere_sortie)

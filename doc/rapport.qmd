@@ -48,7 +48,8 @@ Au-delà de l'argent, jouer permet aussi de rêver, de se divertir et de partage
 
 ## Partie 1
 
-
+```{r}
+library(ggplot2)
 loto |>
   ggplot(aes(x = rapport_du_rang1)) +
   geom_histogram(
@@ -65,6 +66,9 @@ loto |>
     y = "Nombre de tirages"
   ) +
   theme_minimal()
+
+```
+
 
 
 
